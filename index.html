@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elson Antony Paul - Professional Resume</title>
+    <style>
+        /* Base Styles - Psychological Design Principles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Calibri', 'Helvetica Neue', Arial, sans-serif;
+        }
+        
+        body {
+            background: #f8f9fa;
+            color: #2c3e50;
+            line-height: 1.4;
+            padding: 15px;
+            font-size: 11pt;
+        }
+        
+        .resume-container {
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* Header Styles - Trust & Reliability (Blue Psychology) */
+        .header {
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+            color: white;
+            padding: 25px 30px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .name {
+            font-size: 26pt;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+        }
+        
+        .title {
+            font-size: 15pt;
+            font-weight: 300;
+            opacity: 0.95;
+            margin-bottom: 12px;
+            color: #e0f2fe;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 8px;
+            font-size: 9.5pt;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            background: rgba(255,255,255,0.15);
+            padding: 4px 10px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        
+        /* Section Styles - Clean & Professional */
+        .section {
+            padding: 16px 30px;
+            page-break-inside: avoid;
+            margin-bottom: 0;
+        }
+        
+        .section:not(:last-child) {
+            border-bottom: none;
+        }
+        
+        .section-title {
+            color: #1e40af;
+            font-size: 14pt;
+            font-weight: 600;
+            margin-bottom: 12px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #e5e7eb;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background: #2563eb;
+        }
+        
+        /* Professional Summary - Calming White Space */
+        .summary {
+            background: #f8fafc;
+            border-left: 4px solid #2563eb;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .summary p {
+            font-size: 10.5pt;
+            line-height: 1.5;
+            text-align: justify;
+            color: #374151;
+        }
+        
+        /* Core Competencies - Soft Gray Professional Tone */
+        .competencies-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+        
+        .competency-category {
+            background: #f9fafb;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #e5e7eb;
+            transition: all 0.3s ease;
+        }
+        
+        .competency-category:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.1);
+        }
+        
+        .competency-category h3 {
+            color: #1e40af;
+            margin-bottom: 8px;
+            font-size: 10.5pt;
+            font-weight: 600;
+        }
+        
+        .competency-list {
+            list-style-type: none;
+        }
+        
+        .competency-list li {
+            padding: 3px 0;
+            font-size: 9.5pt;
+            position: relative;
+            padding-left: 12px;
+            color: #4b5563;
+        }
+        
+        .competency-list li:before {
+            content: "•";
+            color: #2563eb;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        
+        /* Professional Experience - Clean Timeline */
+        .experience-item {
+            margin-bottom: 14px;
+            position: relative;
+            padding-left: 18px;
+            page-break-inside: avoid;
+            border-left: 2px solid #f3f4f6;
+        }
+        
+        .experience-item::before {
+            content: '';
+            position: absolute;
+            left: -5px;
+            top: 6px;
+            width: 8px;
+            height: 8px;
+            background: #2563eb;
+            border-radius: 50%;
+            border: 2px solid white;
+            box-shadow: 0 0 0 2px #e5e7eb;
+        }
+        
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 4px;
+            position: relative;
+        }
+        
+        .company {
+            font-weight: 700;
+            font-size: 11.5pt;
+            color: #1e40af;
+        }
+        
+        .duration {
+            color: #6b7280;
+            font-weight: 500;
+            font-size: 9.5pt;
+            background: #f3f4f6;
+            padding: 2px 10px;
+            border-radius: 12px;
+        }
+        
+        .position {
+            font-style: italic;
+            color: #374151;
+            margin-bottom: 8px;
+            font-size: 10.5pt;
+            font-weight: 500;
+        }
+        
+        .experience-details {
+            padding-left: 8px;
+        }
+        
+        .experience-details p {
+            font-size: 9.5pt;
+            line-height: 1.4;
+            margin-bottom: 8px;
+            color: #4b5563;
+            text-align: justify;
+        }
+        
+        .experience-details ul {
+            list-style-type: none;
+        }
+        
+        .experience-details li {
+            padding: 2px 0;
+            position: relative;
+            padding-left: 16px;
+            font-size: 9.5pt;
+            line-height: 1.4;
+            color: #4b5563;
+        }
+        
+        .experience-details li::before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #2563eb;
+            font-weight: bold;
+        }
+        
+        .achievement-section {
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px solid #f3f4f6;
+        }
+        
+        .achievement-title {
+            font-weight: 600;
+            color: #1e40af;
+            font-size: 9.5pt;
+            margin-bottom: 4px;
+        }
+        
+        /* Education & Certifications */
+        .education-item, .cert-item {
+            background: #f9fafb;
+            padding: 12px;
+            border-radius: 8px;
+            border-left: 4px solid #2563eb;
+            margin-bottom: 8px;
+        }
+        
+        .degree, .cert-name {
+            font-weight: 600;
+            color: #1e40af;
+            font-size: 10.5pt;
+        }
+        
+        .institution, .cert-provider {
+            color: #6b7280;
+            font-size: 9.5pt;
+            margin-top: 2px;
+        }
+        
+        /* Skills - Professional Layout */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+        
+        .skills-category {
+            background: #f9fafb;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #e5e7eb;
+        }
+        
+        .skills-category h3 {
+            color: #1e40af;
+            margin-bottom: 10px;
+            font-size: 10.5pt;
+            font-weight: 600;
+        }
+        
+        .skills-list {
+            list-style-type: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        
+        .skills-list li {
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+            color: white;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 9pt;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+        
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, #1e40af, #2563eb);
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 9pt;
+            margin-top: auto;
+        }
+        
+        /* Print Styles - ATS Optimization */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+                font-size: 10pt;
+            }
+            
+            .resume-container {
+                max-width: 210mm;
+                min-height: 297mm;
+                box-shadow: none;
+                margin: 0;
+            }
+            
+            .header {
+                padding: 18px 25px;
+            }
+            
+            .name {
+                font-size: 22pt;
+            }
+            
+            .title {
+                font-size: 13pt;
+            }
+            
+            .contact-info {
+                font-size: 8.5pt;
+            }
+            
+            .section {
+                padding: 8px 25px 10px 25px;
+                margin-bottom: 0;
+            }
+            
+            .section-title {
+                font-size: 12pt;
+                margin-bottom: 8px;
+            }
+            
+            .summary {
+                padding: 10px 25px;
+            }
+            
+            .summary p {
+                font-size: 9.5pt;
+                line-height: 1.4;
+            }
+            
+            .competencies-grid {
+                gap: 8px;
+            }
+            
+            .competency-category {
+                padding: 8px;
+            }
+            
+            .experience-item {
+                margin-bottom: 12px;
+            }
+            
+            .competency-list li, 
+            .experience-details li {
+                font-size: 8.5pt;
+                line-height: 1.3;
+            }
+            
+            .experience-details li {
+                padding: 1px 0;
+            }
+            
+            .position, .company {
+                font-size: 9.5pt;
+            }
+            
+            .skills-list li {
+                font-size: 8pt;
+                padding: 3px 8px;
+            }
+            
+            .skills-container {
+                gap: 10px;
+            }
+            
+            .skills-category {
+                padding: 10px;
+            }
+            
+            .footer {
+                display: none;
+            }
+            
+            .page-break {
+                page-break-before: always;
+            }
+            
+            .avoid-break {
+                page-break-inside: avoid;
+            }
+            
+            * {
+                orphans: 2;
+                widows: 2;
+            }
+            
+            .section:not(:last-child) {
+                margin-bottom: 0;
+            }
+        }
+        
+        /* Download Button */
+        .download-container {
+            text-align: center;
+            margin: 15px auto;
+            max-width: 210mm;
+        }
+        
+        .download-btn {
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 12pt;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(37, 99, 235, 0.4);
+        }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <div class="download-container">
+        <button class="download-btn" onclick="downloadPDF()">📄 Download as PDF</button>
+    </div>
+    
+    <div class="resume-container" id="resume">
+        <!-- Header Section -->
+        <header class="header">
+            <h1 class="name">ELSON ANTONY PAUL</h1>
+            <div class="title">Assistant Manager | Vendor Management & Business Intelligence</div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>✉️ proximoelson@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <span>🔗 LinkedIn Profile</span>
+                </div>
+                <div class="contact-item">
+                    <span>📍 Bengaluru, Karnataka, India</span>
+                </div>
+            </div>
+        </header>
+        
+        <!-- Professional Summary -->
+        <section class="section summary">
+            <h2 class="section-title">PROFESSIONAL SUMMARY</h2>
+            <p>Results-driven Assistant Manager with <strong>8+ years</strong> of comprehensive experience in Procurement Management, Data Analysis, and Operations Excellence. Proven expertise in implementing Power BI for advanced MIS reporting, transforming complex data into actionable insights that drive strategic decision-making. Demonstrated success in vendor management, government procurement compliance, and establishing strategic partnerships through effective negotiation and relationship building.</p>
+            
+            <p style="margin-top: 12px;">Specialized in leveraging Power Automate for workflow optimization and task automation, significantly improving operational productivity and accuracy. Strong technical proficiency in Python, MS Excel, and data storytelling, combined with extensive experience in Central Government GFR regulations and international vendor negotiations. Recognized for solving complex operational challenges while delivering measurable results in dynamic, fast-paced environments.</p>
+        </section>
+        
+        <!-- Core Competencies -->
+        <section class="section avoid-break">
+            <h2 class="section-title">CORE COMPETENCIES</h2>
+            <div class="competencies-grid">
+                <div class="competency-category">
+                    <h3>Procurement & Vendor Management</h3>
+                    <ul class="competency-list">
+                        <li>Government Procurement (GFR)</li>
+                        <li>Vendor Negotiation & Relations</li>
+                        <li>Tender Planning & Execution</li>
+                        <li>International Vendor Management</li>
+                        <li>Contract Administration</li>
+                        <li>Cost Optimization Strategies</li>
+                    </ul>
+                </div>
+                
+                <div class="competency-category">
+                    <h3>Business Intelligence & Analytics</h3>
+                    <ul class="competency-list">
+                        <li>Power BI Implementation</li>
+                        <li>Data Visualization & Storytelling</li>
+                        <li>MIS Reporting & Analysis</li>
+                        <li>Power Automate Workflows</li>
+                        <li>Python & Advanced Excel</li>
+                        <li>Performance Metrics & KPIs</li>
+                    </ul>
+                </div>
+                
+                <div class="competency-category">
+                    <h3>Operations & Strategy</h3>
+                    <ul class="competency-list">
+                        <li>Stakeholder Relationship Mgmt</li>
+                        <li>Process Optimization</li>
+                        <li>Financial Planning & Control</li>
+                        <li>Compliance & Risk Management</li>
+                        <li>Team Leadership & Development</li>
+                        <li>Project Execution & Delivery</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Professional Experience -->
+        <section class="section avoid-break">
+            <h2 class="section-title">PROFESSIONAL EXPERIENCE</h2>
+            
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div class="company">UNext Learning</div>
+                    <div class="duration">August 2022 – Present</div>
+                </div>
+                <div class="position">Assistant Manager - Vendor Management & Business Intelligence</div>
+                <div class="experience-details">
+                    <p>Spearheaded operational efficiency enhancement by integrating Power BI into MIS reporting processes, enabling dynamic data visualization and strategic insights for executive decision-making. Successfully implemented Power Automate solutions to streamline workflows and reduce manual processing errors.</p>
+                    <ul>
+                        <li><strong>Data Management & Analytics:</strong> Managed comprehensive student data management systems and implemented advanced MIS reporting for detailed operational analysis</li>
+                        <li><strong>Vendor Management Excellence:</strong> Led technical commercial negotiations with vendors and suppliers, securing cost-effective solutions while maintaining quality standards</li>
+                        <li><strong>Process Optimization:</strong> Established streamlined workflows for daily departmental activities and optimized project execution timelines through strategic planning</li>
+                        <li><strong>Stakeholder Collaboration:</strong> Managed cross-functional stakeholder relationships, fostering collaboration to align organizational goals and improve operational outcomes</li>
+                        <li><strong>Operations Calendar Management:</strong> Organized and maintained comprehensive operations calendar, ensuring efficient resource allocation and timeline adherence</li>
+                        <li><strong>Business Intelligence Implementation:</strong> Delivered measurable productivity improvements through data-driven automation and workflow optimization initiatives</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div class="company">REVA Academy for Corporate Excellence (RACE)</div>
+                    <div class="duration">April 2022 – August 2022</div>
+                </div>
+                <div class="position">Operations Executive</div>
+                <div class="experience-details">
+                    <p>Managed comprehensive financial operations including income and expenditure oversight, ensuring operational transparency and accountability across university departments.</p>
+                    <ul>
+                        <li><strong>Financial Management:</strong> Oversaw complete income and expenditure management, ensuring financial accountability and operational transparency</li>
+                        <li><strong>Vendor Relations & Cost Control:</strong> Executed strategic price negotiations and quality assessments, achieving significant cost reductions while maintaining service standards</li>
+                        <li><strong>Payment Processing:</strong> Initiated and reconciled mentor payments with accounting teams, ensuring accurate financial reporting and timely disbursements</li>
+                        <li><strong>Cross-Departmental Collaboration:</strong> Partnered with marketing teams for brand development initiatives and maintained streamlined departmental workflows</li>
+                        <li><strong>Procurement Excellence:</strong> Prepared and finalized comprehensive procurement reports, ensuring efficient processing and timely vendor payments</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div class="company">Institute for Stem Cell Science and Regenerative Medicine (DBT-inStem)</div>
+                    <div class="duration">April 2017 – 2022</div>
+                </div>
+                <div class="position">Purchase Assistant</div>
+                <div class="experience-details">
+                    <p>Managed complex procurement processes in compliance with Central Government GFR regulations while handling international vendor negotiations for specialized research equipment.</p>
+                    <ul>
+                        <li><strong>Government Compliance:</strong> Executed procurement processes in full alignment with Central Government GFR regulations, ensuring 100% compliance and audit readiness</li>
+                        <li><strong>International Vendor Management:</strong> Negotiated with international vendors for specialized research equipment, balancing competitive pricing with quality requirements</li>
+                        <li><strong>Data Analysis & Cost Optimization:</strong> Implemented analysis techniques for historical price trends and vendor comparisons, improving negotiation outcomes and cost savings</li>
+                        <li><strong>Digital Procurement:</strong> Facilitated seamless vendor connections through GeM portal, adhering to updated government procurement policies</li>
+                        <li><strong>Audit Support:</strong> Provided comprehensive audit support including detailed cost reports, demonstrating strong analytical capabilities and procurement expertise</li>
+                    </ul>
+                    <div class="achievement-section">
+                        <div class="achievement-title">Key Responsibilities:</div>
+                        <ul>
+                            <li>Purchase Order preparation and vendor query resolution</li>
+                            <li>Tender process assistance and vendor price negotiation</li>
+                            <li>Accounts payable management and vendor book reconciliation</li>
+                            <li>Invoice processing and payment coordination</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div class="company">Winprotech IT Solutions India Private Limited</div>
+                    <div class="duration">October 2015 – October 2016</div>
+                </div>
+                <div class="position">Accounts Executive</div>
+                <div class="experience-details">
+                    <p>Managed comprehensive accounting operations including vendor account reconciliation, financial reporting, and team supervision across multiple departments.</p>
+                    <ul>
+                        <li><strong>Financial Operations:</strong> Executed administrative tasks, document management, and vendor account reconciliation with monthly statement verification</li>
+                        <li><strong>Cross-Departmental Support:</strong> Provided administrative support to operations, finance, and administration departments, enhancing overall organizational efficiency</li>
+                        <li><strong>Team Leadership:</strong> Supervised two accounts receivable clerks, overseeing payment processing and ensuring vendor data accuracy</li>
+                        <li><strong>Financial Reporting:</strong> Prepared accounts payable reports for management review and created financial statement compilations for Directors' approval</li>
+                        <li><strong>Process Improvement:</strong> Implemented procedures to eliminate accounts payable errors and streamlined payment processes</li>
+                    </ul>
+                    <div class="achievement-section">
+                        <div class="achievement-title">Key Achievements:</div>
+                        <ul>
+                            <li>Maintained systematic record organization and implemented cost-reduction decision support reports</li>
+                            <li>Established systematic payment reporting system preventing supplier payment delays</li>
+                            <li>Improved management decision-making through detailed financial analysis and reporting</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Education -->
+        <section class="section avoid-break">
+            <h2 class="section-title">EDUCATION</h2>
+            <div class="education-item">
+                <div class="degree">Master of Commerce (M.Com)</div>
+                <div class="institution">Kristu Jayanti College Autonomous | Accounting and Taxation | 2012 – 2014</div>
+            </div>
+            <div class="education-item">
+                <div class="degree">Bachelor of Commerce (B.Com)</div>
+                <div class="institution">St. Joseph's Evening College (Autonomous) | Marketing and HR | 2009 – 2012</div>
+            </div>
+        </section>
+        
+        <!-- Certifications -->
+        <section class="section avoid-break">
+            <h2 class="section-title">PROFESSIONAL CERTIFICATIONS</h2>
+            <div class="cert-item">
+                <div class="cert-name">Managing Customers Using Technology</div>
+                <div class="cert-provider">Professional Development Certification</div>
+            </div>
+            <div class="cert-item">
+                <div class="cert-name">How to Build a BI Dashboard Using Google Data Studio and BigQuery</div>
+                <div class="cert-provider">Data Analytics & Business Intelligence</div>
+            </div>
+            <div class="cert-item">
+                <div class="cert-name">Data Analysis using Excel Course</div>
+                <div class="cert-provider">Advanced Excel & Data Analysis</div>
+            </div>
+        </section>
+        
+        <!-- Skills -->
+        <section class="section avoid-break">
+            <h2 class="section-title">TECHNICAL SKILLS</h2>
+            <div class="skills-container">
+                <div class="skills-category">
+                    <h3>Business Intelligence & Analytics</h3>
+                    <ul class="skills-list">
+                        <li>Power BI</li>
+                        <li>Power Automate</li>
+                        <li>Google Data Studio</li>
+                        <li>BigQuery</li>
+                        <li>Python</li>
+                        <li>Advanced Excel</li>
+                        <li>Data Visualization</li>
+                        <li>MIS Reporting</li>
+                    </ul>
+                </div>
+                
+                <div class="skills-category">
+                    <h3>Procurement & Operations</h3>
+                    <ul class="skills-list">
+                        <li>Vendor Management</li>
+                        <li>Government Procurement</li>
+                        <li>Tender Planning</li>
+                        <li>Contract Negotiation</li>
+                        <li>SAP (FICO)</li>
+                        <li>GeM Portal</li>
+                        <li>Compliance Management</li>
+                        <li>Financial Analysis</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <p>🌟 References available upon request | Designed for professional excellence 🌟</p>
+        </footer>
+    </div>
+    
+    <script>
+        function downloadPDF() {
+            const element = document.getElementById('resume');
+            const opt = {
+                margin: [0.3, 0.3, 0.3, 0.3],
+                filename: 'Elson_Antony_Paul_Resume.pdf',
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { 
+                    scale: 2, 
+                    useCORS: true,
+                    letterRendering: true,
+                    allowTaint: false,
+                    backgroundColor: '#ffffff'
+                },
+                jsPDF: { 
+                    unit: 'in', 
+                    format: 'a4', 
+                    orientation: 'portrait',
+                    compress: true
+                }
+            };
+
+            const originalText = document.querySelector('.download-btn').innerHTML;
+            document.querySelector('.download-btn').innerHTML = '⏳ Generating PDF...';
+            document.querySelector('.download-btn').disabled = true;
+            
+            html2pdf().set(opt).from(element).save().then(() => {
+                document.querySelector('.download-btn').innerHTML = originalText;
+                document.querySelector('.download-btn').disabled = false;
+            });
+        }
+    </script>
+</body>
+</html>
